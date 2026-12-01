@@ -1,0 +1,7 @@
+# Cloudflare Pages omleidingen (1 dec 2026, na melding Google Search Console)
+# /bestemming/ heeft geen eigen pagina: stuur naar het overzicht
+/bestemming /bestemmingen/ 301
+/bestemming/ /bestemmingen/ 301
+# Oude/geraden zoekadressen horen bij zoeken.vluchtdeals.com; hier naar de homepage
+/flights /#zoeken 301
+/flights/* /#zoeken 301
