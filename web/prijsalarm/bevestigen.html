@@ -55,6 +55,7 @@ table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}th,td{tex
 .pa-box h2{margin:0 0 8px;font-size:22px;color:var(--ink)}.pa-box p{color:#3A4268;margin:0 0 12px}
 .pa-box .btn{border:0;cursor:pointer;font:700 16px Inter,sans-serif}.pa-box .btn[disabled]{opacity:.6;cursor:default}
 .pa-msg{margin-top:12px;font-size:15px}.pa-msg.err{color:#B42318}
+.pa-box strong,.pa-box b{color:var(--ink)}
 </style>
 </head>
 <body>
@@ -105,7 +106,7 @@ btn&&btn.addEventListener('click',function(){
   btn.disabled=true;var old=btn.textContent;btn.textContent='Bezig…';msg.className='pa-msg';msg.textContent='';
   fetch(window.PA_URL,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({t:t})})
   .then(function(r){return r.json().catch(function(){return{ok:false}})})
-  .then(function(j){if(j&&j.ok){history.replaceState(null,'',location.pathname);window.PA_DONE(j,I,box,esc)}else{msg.className='pa-msg err';msg.textContent=(j&&j.fout)||'Dat lukte niet. Probeer het over een paar minuten opnieuw.';btn.disabled=false;btn.textContent=old}})
+  .then(function(j){if(j&&j.ok){history.replaceState(null,'',location.pathname);var h1=document.querySelector('h1'),ld=document.querySelector('.lead');if(h1)h1.textContent='Gelukt';if(ld)ld.textContent='';window.PA_DONE(j,I,box,esc)}else{msg.className='pa-msg err';msg.textContent=(j&&j.fout)||'Dat lukte niet. Probeer het over een paar minuten opnieuw.';btn.disabled=false;btn.textContent=old}})
   .catch(function(){msg.className='pa-msg err';msg.textContent='Geen verbinding. Probeer het opnieuw.';btn.disabled=false;btn.textContent=old});
 });
 })();
