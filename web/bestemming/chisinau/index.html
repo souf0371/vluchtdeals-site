@@ -164,11 +164,11 @@ label.fl{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:7
     <button class="btn" type="submit">Zoek vluchten →</button>
   </form>
 <form class="yellow alarm" id="prijsalarm" method="POST" action="/api/prijsalarm" novalidate aria-labelledby="pa-h"
-    data-prijzen='{&quot;ALL&quot;: {&quot;nu&quot;: 60, &quot;normaal&quot;: 124}, &quot;AMS&quot;: {&quot;nu&quot;: 157, &quot;normaal&quot;: 190}, &quot;BRU&quot;: {&quot;nu&quot;: 60, &quot;normaal&quot;: 124}, &quot;DUS&quot;: {&quot;nu&quot;: 141, &quot;normaal&quot;: 198}}' data-dest="RMO" data-naam="Chisinau">
+    data-prijzen='{&quot;ALL&quot;: {&quot;nu&quot;: 60, &quot;normaal&quot;: 124}, &quot;AMS&quot;: {&quot;nu&quot;: 157, &quot;normaal&quot;: 190}, &quot;EIN&quot;: {&quot;nu&quot;: 174, &quot;normaal&quot;: 187}, &quot;BRU&quot;: {&quot;nu&quot;: 60, &quot;normaal&quot;: 124}, &quot;DUS&quot;: {&quot;nu&quot;: 141, &quot;normaal&quot;: 198}}' data-dest="RMO" data-naam="Chisinau">
     <h2 id="pa-h">Prijsalarm voor Chisinau</h2>
     <p style="margin:0">Wij houden de prijs elke dag in de gaten. Zakt een retourvlucht onder jouw grens, dan krijg je een mail.</p>
     <div class="f2">
-      <label class="fl">Vertrek vanaf<select name="van" id="pa-van"><option value="ALL" selected>Alle luchthavens</option><option value="AMS">Amsterdam (AMS)</option><option value="BRU">Brussel en Charleroi (BRU)</option><option value="DUS">Düsseldorf en Weeze (DUS)</option></select></label>
+      <label class="fl">Vertrek vanaf<select name="van" id="pa-van"><option value="ALL" selected>Alle luchthavens</option><option value="AMS">Amsterdam (AMS)</option><option value="EIN">Eindhoven (EIN)</option><option value="BRU">Brussel en Charleroi (BRU)</option><option value="DUS">Düsseldorf en Weeze (DUS)</option></select></label>
       <label class="fl">Mail mij onder<span class="eur"><span aria-hidden="true">€</span><input type="number" name="prijs" id="pa-prijs" inputmode="numeric" min="10" max="5000" step="1" value="50" required aria-describedby="pa-hint"></span></label>
     </div>
     <p class="hint" id="pa-hint">Nu €60 · normaal €124 (retour, per persoon)</p>
